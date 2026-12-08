@@ -3,7 +3,8 @@ import localFont from "next/font/local";
 import { Geist } from "next/font/google";
 import { cn } from "@/lib/utils";
 import "./globals.css";
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
+import { ThemeProvider } from "next-themes";
 
 export const metadata: Metadata = {
   title: "Shopping",
@@ -16,8 +17,15 @@ const vazirFont = localFont({
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html className={cn("font-sans", geist.variable)}>
-      <body className={`${vazirFont.className} antialiased`}>{children}</body>
+    <html
+      suppressHydrationWarning
+      dir="rtl"
+      className={cn("font-sans", geist.variable)}>
+      <body className={`${vazirFont.className} antialiased overflow-x-hidden`}>
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+          {children}
+        </ThemeProvider>
+      </body>
     </html>
   );
 }
