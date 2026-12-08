@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { UserIcon } from "lucide-react";
+import { ShoppingCart, UserIcon } from "lucide-react";
 import Link from "next/link";
 
 const Header = () => {
@@ -13,6 +13,12 @@ const Header = () => {
           </Link>
         </div>
         <div className="space-x-2">
+          <Button asChild>
+            <Link href="/cart">
+              <ShoppingCart />
+              سبد خرید
+            </Link>
+          </Button>
           <Button asChild>
             <Link href="/sign-in">
               <UserIcon className="w-4 h-4 ml-2" />
