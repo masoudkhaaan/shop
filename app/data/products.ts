@@ -1,0 +1,90 @@
+const data = {
+  products: [
+    {
+      name: "iPhone 13",
+      slug: "iphone-13",
+      category: "موبایل",
+      description:
+        "عملکرد روان با پردازنده قدرتمند و دوربین باکیفیت برای استفاده روزمره.",
+      image: "/images/mobile/01.png",
+      price: 109,
+      brand: "Apple",
+      stock: 5,
+    },
+    {
+      name: "iPhone 14",
+      slug: "iphone-14",
+      category: "موبایل",
+      description:
+        "گوشی جدید اپل با دوربین پیشرفته، نمایشگر باکیفیت و عملکرد سریع.",
+      image: "/images/mobile/02.png",
+      price: 129,
+      brand: "Apple",
+      stock: 12,
+    },
+    {
+      name: "iPhone 15 Pro",
+      slug: "iphone-15-pro",
+      category: "موبایل",
+      description:
+        "آیفون ۱۵ پرو با طراحی تیتانیومی، دوربین حرفه‌ای و پردازنده قدرتمند.",
+      image: "/images/mobile/03.png",
+      price: 199,
+      brand: "Apple",
+      stock: 8,
+    },
+    {
+      name: "Samsung Galaxy S23",
+      slug: "samsung-galaxy-s23",
+      category: "موبایل",
+      description: "گوشی سامسونگ با نمایشگر AMOLED و دوربین حرفه‌ای.",
+      image: "/images/mobile/04.png",
+      price: 95,
+      brand: "Samsung",
+      stock: 15,
+    },
+    {
+      name: "MacBook Air M3",
+      slug: "macbook-air-m3",
+      category: "لپ‌تاپ",
+      description: "مک‌بوک ایر با پردازنده M3، طراحی باریک و عمر باتری بالا.",
+      image: "/images/macbook/01.png",
+      price: 899,
+      brand: "Apple",
+      stock: 7,
+    },
+    {
+      name: "Apple Macbook Air 15 silver",
+      slug: "macbook-air-15-silver",
+      category: "لپ‌تاپ",
+      description:
+        "لپ‌تاپ حرفه‌ای اپل با قدرت پردازشی بالا و نمایشگر فوق‌العاده.",
+      image: "/images/macbook/02.png",
+      price: 1499,
+      brand: "Apple",
+      stock: 4,
+    },
+    {
+      name: "AirPods Pro 2",
+      slug: "airpods-pro-2",
+      category: "هدفون",
+      description: "هدفون بی‌سیم اپل با قابلیت حذف نویز فعال و صدای شفاف.",
+      image: "/images/headphone/01.png",
+      price: 249,
+      brand: "Apple",
+      stock: 15,
+    },
+    {
+      name: "Sony WH-1000XM5",
+      slug: "sony-wh-1000xm5",
+      category: "هدفون",
+      description: "هدفون حرفه‌ای سونی با کیفیت صدای عالی و حذف نویز هوشمند.",
+      image: "/images/headphone/02.png",
+      price: 299,
+      brand: "Apple",
+      stock: 6,
+    },
+  ],
+};
+
+export default data;
