@@ -5,7 +5,7 @@ export default function Home() {
 
    return(
     <>
-   <ProductList data={data.products} title="محصولات"  limit={3}/>
+   <ProductList data={data.products} title="محصولات"  />
     </>
    )
 

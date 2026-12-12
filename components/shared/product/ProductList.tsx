@@ -1,3 +1,5 @@
+import ProductCard from "./productCard";
+
 const ProductList = ({
   data,
   title,
@@ -14,7 +16,7 @@ const ProductList = ({
       {data.length > 0 ? (
         <div className="grid grid-cols-4 gap-4 ">
           {limitedData.map((item: any) => (
-            <div key={item.slug}>{item.name}</div>
+           <ProductCard key={item.slug} product={item} />
           ))}
         </div>
       ) : (
