@@ -1,11 +1,13 @@
 import ProductList from "@/components/shared/product/ProductList";
-import data from "../../data/products";
+import { getLatestProducts } from "@/lib/actions/product.actions";
 
-export default function Home() {
+
+export default async function Home() {
+  const latestProducts = await getLatestProducts();
 
    return(
     <>
-   <ProductList data={data.products} title="محصولات"  />
+   <ProductList data={latestProducts} title="محصولات"  />
     </>
    )
 
